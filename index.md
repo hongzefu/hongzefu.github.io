@@ -1,5 +1,6 @@
 ---
 layout: homepage
+robomme_demo: true
 ---
 
 ## About Me
@@ -24,14 +25,3 @@ I am an MS ECE student in the robotics track at the [University of Michigan](htt
 {% include_relative _includes/publications.md %}
 
 {% include_relative _includes/services.md %}
-
-## RoboMME Interactive Demo 🚀🚀🚀 {#robomme-demo}
-
-[Open on Hugging Face](https://huggingface.co/spaces/HongzeFu/RoboMME)
-
-<iframe
-  src="https://hongzefu-robomme.hf.space/"
-  title="RoboMME Interactive Demo"
-  loading="lazy"
-  style="display: block; width: 100%; height: clamp(32rem, 85vh, 56rem); border: 0;"
-></iframe>

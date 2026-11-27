@@ -1,0 +1,84 @@
+@media screen and (min-width: 961px) {
+  .homepage-intro {
+    display: grid;
+    grid-template-columns: 232px minmax(0, 650px);
+    justify-content: space-between;
+    column-gap: 2rem;
+    max-width: 100%;
+  }
+
+  .homepage-intro > header {
+    position: sticky;
+    top: 0;
+    align-self: start;
+  }
+
+  .homepage-intro > section {
+    width: auto;
+  }
+}
+
+.robomme-demo {
+  --demo-border: #b7c6d7;
+  --demo-bar: #eef3f8;
+  --demo-surface: #fff;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  float: none;
+  margin: 0 auto;
+  padding: 0;
+  border: 1px solid var(--demo-border);
+  background: var(--demo-surface);
+}
+
+.robomme-demo__bar {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  padding: 1rem clamp(0.75rem, 2vw, 1.5rem);
+  border-bottom: 1px solid var(--demo-border);
+  background: var(--demo-bar);
+}
+
+.robomme-demo__bar h2 {
+  margin: 0;
+  font-size: clamp(1.125rem, 4.6vw, 1.375rem);
+  scroll-margin-top: 2rem;
+}
+
+.robomme-demo__bar a {
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.robomme-demo iframe {
+  display: block;
+  width: 100%;
+  height: clamp(36rem, 89vh, 60rem);
+  border: 0;
+}
+
+.homepage-footnote {
+  position: static;
+  float: none;
+  width: auto;
+  margin: 1rem auto 0;
+}
+
+@media screen and (min-width: 961px) {
+  .robomme-demo {
+    width: calc(100% - 2rem);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .homepage-auto-dark .robomme-demo {
+    --demo-border: #4a586e;
+    --demo-bar: #202938;
+    --demo-surface: #151b25;
+  }
+}
