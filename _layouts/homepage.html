@@ -31,10 +31,11 @@
     <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css">
     <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
     {% endif %}
+    <link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}">
 
   </head>
-  <body>
-    <div class="wrapper">
+  <body{% if site.auto_dark_mode %} class="homepage-auto-dark"{% endif %}>
+    <div class="wrapper homepage-intro">
       <header>
         
         {% if site.avatar %}
@@ -95,17 +96,16 @@
 
       {{ content }}
 
-      <br>
-
-      {% if site.enable_footnote %}
-      <p><small>Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small></p>
-      {% endif %}
-
       </section>
-      <footer>
-        
-      </footer>
     </div>
+    {% if page.robomme_demo %}
+    {% include robomme-demo.html %}
+    {% endif %}
+    {% if site.enable_footnote %}
+    <footer class="homepage-footnote">
+      <small>Powered by Jekyll and <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a> theme.</small>
+    </footer>
+    {% endif %}
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
     {% if site.google_analytics %}
     <script>
