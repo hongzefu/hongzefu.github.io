@@ -28,6 +28,7 @@ main:
     code: https://github.com/physical-world/physical-world-release
     website: https://physical-world.github.io/
     image: /assets/img/physicalworld-overview.jpg
+    video: https://physical-world.github.io/videos/teaser/teaser.mp4
     image_alt: PhysiCalWorld method overview showing how an agent's interactions provide context for a world model's predictions
 
   - title: "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies"
