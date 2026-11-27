@@ -18,11 +18,9 @@ github_link: https://github.com/hongzefu
 # linkedin: https://www.linkedin.com/
 # twitter: https://twitter.com/
 
-# Images (e.g., your profile picture and your website's favicon) 
-# "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
+# 头像与站点图标
 avatar: ./assets/img/mugshot.jpg
-favicon: ./assets/img/favicon.png
-favicon_dark: ./assets/img/favicon-dark.png
+favicon: /assets/img/favicon-umich.ico
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
