@@ -1,11 +1,10 @@
 main:
 
-  - title: "RoboMME-Plus: Benchmarking Memory Generalization and Adaptation for Robot Policies"
-    authors: Yinpei Dai, Yuejiang Liu, <strong>Hongze Fu</strong>, Chelsea Finn, Nima Fazeli, Joyce Chai
-    code: https://github.com/RoboMME/robomme_benchmark
-    website: https://robomme.github.io/plus.html
-    image: https://robomme.github.io/video/plus-teaser.jpg?v=10570c00787f
-    video: https://robomme.github.io/video/plus-teaser.mp4?v=8eeb8a32917c
+  - title: "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies"
+    authors: <strong>Hongze Fu</strong><sup>*</sup>, Shaolong Li<sup>*</sup>, Byeongju Woo, Yunhao Luo, Yinpei Dai, Joyce Chai<sup>†</sup>, Nima Fazeli<sup>†</sup>
+    equal_contribution_and_advising: true
+    image: /assets/img/motionmem-overview.png
+    image_alt: Sparse frame sampling and motion token encoding in MotionMEM
 
   - title: "LeanWAM: Learning Latent World Action Models from Frozen Video Models"
     authors: Shaolong Li<sup>*</sup>, <strong>Hongze Fu</strong><sup>*</sup>, Joyce Chai<sup>†</sup>, Yinpei Dai<sup>†</sup>
@@ -15,11 +14,12 @@ main:
     image: /assets/img/leanwam-overview.webp
     image_alt: LeanWAM two-stage method overview
 
-  - title: "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies"
-    authors: <strong>Hongze Fu</strong><sup>*</sup>, Shaolong Li<sup>*</sup>, Byeongju Woo, Yunhao Luo, Yinpei Dai, Joyce Chai<sup>†</sup>, Nima Fazeli<sup>†</sup>
-    equal_contribution_and_advising: true
-    image: /assets/img/motionmem-overview.png
-    image_alt: Sparse frame sampling and motion token encoding in MotionMEM
+  - title: "RoboMME-Plus: Benchmarking Memory Generalization and Adaptation for Robot Policies"
+    authors: Yinpei Dai, Yuejiang Liu, <strong>Hongze Fu</strong>, Chelsea Finn, Nima Fazeli, Joyce Chai
+    code: https://github.com/RoboMME/robomme_benchmark
+    website: https://robomme.github.io/plus.html
+    image: https://robomme.github.io/video/plus-teaser.jpg?v=10570c00787f
+    video: https://robomme.github.io/video/plus-teaser.mp4?v=8eeb8a32917c
 
   - title: "PhysiCalWorld: In-Context Physics Calibration for World Models"
     authors: Yunhao Luo<sup>*</sup>, Wentao He<sup>*</sup>, Yinpei Dai, Hyelin Nam, <strong>Hongze Fu</strong>, Joyce Chai, Nima Fazeli<sup>†</sup>, Jeong Joon Park<sup>†</sup>
@@ -27,8 +27,8 @@ main:
     pdf: https://arxiv.org/pdf/2610.30125
     code: https://github.com/physical-world/physical-world-release
     website: https://physical-world.github.io/
-    image: /assets/img/physicalworld-demo.jpg
-    image_alt: PhysiCalWorld Push-T simulation under different mass distributions
+    image: /assets/img/physicalworld-overview.jpg
+    image_alt: PhysiCalWorld method overview showing how an agent's interactions provide context for a world model's predictions
 
   - title: "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies"
     authors: Yinpei Dai*, <strong>Hongze Fu</strong>*, Jayjun Lee, Yuejiang Liu, Haoran Zhang, Jianing Yang, Chelsea Finn, Nima Fazeli, Joyce Chai
