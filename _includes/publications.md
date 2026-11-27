@@ -9,12 +9,12 @@
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     {% if link.video %}
-    <video class="teaser img-fluid z-depth-1" controls autoplay muted loop playsinline preload="metadata" aria-label="{{ link.title | escape }}"{% if link.image %} poster="{{ link.image | relative_url }}"{% endif %}>
+    <video class="teaser img-fluid z-depth-1" controls autoplay muted loop playsinline preload="auto" aria-label="{{ link.title | escape }}"{% if link.image %} poster="{{ link.image | relative_url }}"{% endif %}>
       <source src="{{ link.video | relative_url }}" type="video/mp4">
       Your browser does not support the video tag.
     </video>
     {% elsif link.image %}
-    <img src="{{ link.image | relative_url }}" alt="{{ link.image_alt | default: link.title | escape }}" class="teaser img-fluid z-depth-1">
+    <img src="{{ link.image | relative_url }}" alt="{{ link.image_alt | default: link.title | escape }}" class="teaser img-fluid z-depth-1" style="object-fit: contain; background-color: white;">
     {% endif %}
     {% if link.conference_short %} 
     <abbr class="badge">{{ link.conference_short }}</abbr>
