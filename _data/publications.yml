@@ -3,6 +3,7 @@ main:
   - title: "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies"
     authors: <strong>Hongze Fu</strong><sup>*</sup>, Shaolong Li<sup>*</sup>, Byeongju Woo, Yunhao Luo, Yinpei Dai, Joyce Chai<sup>†</sup>, Nima Fazeli<sup>†</sup>
     equal_contribution_and_advising: true
+    arxiv: https://arxiv.org/abs/2611.36715
     website: https://hongzefu.github.io/motionmem/
     image: /assets/img/motionmem-overview.png
     image_alt: Sparse frame sampling and motion token encoding in MotionMEM

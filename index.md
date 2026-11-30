@@ -15,6 +15,7 @@ I am an MS ECE student in the robotics track at the [University of Michigan](htt
 
 ## News
 
+- **[Nov. 2026]** Our [MotionMEM preprint](https://arxiv.org/abs/2611.36715) is out! We add self-supervised motion tokens to the frame memory of a VLA policy, recording what changes between the sampled frames.
 - **[Nov. 2026]** Our [LeanWAM preprint](https://arxiv.org/abs/2611.31740) is out! We train a lightweight robot policy using predictive representations from a frozen video model.
 - **[Oct. 2026]** The [RoboMME-Plus preview](https://robomme.github.io/plus.html) is live! Explore how robot memory policies adapt when familiar tasks change.
 - **[Oct. 2026]** Our [PhysiCalWorld preprint](https://arxiv.org/abs/2610.30125) is out! A short interaction helps a world model calibrate its predictions to the physics of a new scene.
